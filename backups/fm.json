@@ -1,5 +1,5 @@
 {
-  "spider": "https://img2.gelonghui.com/library/33627-30685b98-19f0-4be4-a502-fe9757dde99d.png;md5;‎3362747efffdddbb8da844a07be8b00c‎",
+  "spider": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
@@ -30,6 +30,7 @@
       "key": "PanMarket",
       "name": "🐼┃网盘┃应用",
       "type": 3,
+      "timeout": 30,
       "api": "csp_PanMarket",
       "searchable": 0,
       "style": {
@@ -86,8 +87,6 @@
       "ext": {
         "site_urls": [
           "http://sd.sduc.live/",
-          "http://go.sduc.live/",
-          "http://sd.sduc.store/",
           "http://go.sduc.store/"
         ],
         "threadinfo": {
@@ -234,10 +233,11 @@
       "filterable": 1
     },
     {
-      "key": "csp_Tvyb",
-      "name": "🌤︎️┃云播┃影视",
+      "key": "csp_Jpys",
+      "name": "🥇️┃金牌┃影视",
       "type": 3,
-      "api": "csp_Tvyb"
+      "api": "csp_Jpys",
+      "ext": "https://m.vv3nwjk.com"
     },
     {
       "key": "白天鹅",
@@ -246,11 +246,10 @@
       "api": "csp_AppTe"
     },
     {
-      "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视",
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
       "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://m.vv3nwjk.com"
+      "api": "csp_Tvyb"
     },
     {
       "key": "荐片",
