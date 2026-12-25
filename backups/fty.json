@@ -1,9 +1,9 @@
 {
-"spider":"https://xiuxiu-pro-new.meitudata.com/posters/29274aabc93ee5a8d371441eeecc9245.jpg;md5;f78e7f35f6e342f27de9e855799248bd",
+"spider":"https://xiuxiu-pro-new.meitudata.com/posters/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
 "wallpaper":"https://动态壁纸.饭.eu.org/",
 
 "sites":[
-{"key":"点我切源","name":"片单┃ <Fix所有>","type": 3, "api": "csp_DouDouGuard","indexs":1,"searchable": 0,"quickSearch": 0,"changeable":0},
+{"key":"点我切源","name":"片单┃ <Fix瓜子>","type": 3, "api": "csp_DouDouGuard","indexs":1,"searchable": 0,"quickSearch": 0,"changeable":0},
 {"key":"MDrive","name":"🗂我的云盘┃配置","type":3,"api":"csp_MyDriveGuard","changeable":0,"indexs":0,"searchable":1,"style":{"type":"oval"},"ext":{"Cloud-drive":"tvfan/Cloud-drive.txt"}},
 {"key":"玩偶","name":"👽玩偶哥哥┃4K弹幕","type":3,"api":"csp_WoGGGuard","timeout":30,"searchable":1,"quickSearch":1,"changeable":0, "ext": {"Cloud-drive":"tvfan/Cloud-drive.txt"}},
 //{"key":"YGP","name":"🚀荐影┃预告片","type":3,"api":"csp_YGPGuard","searchable":0,"quickSearch":0,"changeable":0},
@@ -58,7 +58,7 @@
 {"key":"push_agent","name":"🛴手机┃推送","type":3,"api":"csp_PushGuard","searchable":0,"quickSearch":0,"ext": {"Cloud-drive":"tvfan/Cloud-drive.txt"}},
 {"key":"cc","name":"请勿信视频中任何广告","type":3,"api":"csp_XPathGuard","searchable":1,"quickSearch":0,"changeable":0}
 ],
-"logo":"https://bdcache1-f1.v3mh.com/image/25-12-16/6941612717007.gif",
+"logo":"https://img.36krcdn.com/hsossms/20261224/v2_610d1f7b3ec74048b552124a8bb41667@000000_img_000",
 "hosts":["fiizvfck.top=cmcc.vvvv.ee","sub.ottiptv.cc=cmcc.vvvv.ee"],
 "lives":[
 {"name":"Supprise","type":0,"url":"http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt","playerType":2},
