@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;b6f97759a299d015db85d2e92c709f4d",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;739e76c20cf71c6cbb25c66199dcd10c",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "warningText": "仅作学习交流测试使用，配置或下载后请于24小时之内删除",
   "lives": [
@@ -726,6 +726,12 @@
       "api": "csp_HBKanJuMeCAT"
     },
     {
+      "key": "muqi",
+      "name": "幕启|软件",
+      "type": 3,
+      "api": "csp_HBMuQiCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -1066,6 +1072,12 @@
       "api": "csp_HBXingChenCAT"
     },
     {
+      "key": "yingchao",
+      "name": "影巢|网站",
+      "type": 3,
+      "api": "csp_HBYingChaoCAT"
+    },
+    {
       "key": "xifan",
       "name": "稀饭|动漫",
       "type": 3,
@@ -1305,6 +1317,16 @@
       "type": 3,
       "api": "csp_HBManJuCAT",
       "ext": "DTUUHTg4UEg="
+    },
+    {
+      "key": "juxiaoman",
+      "name": "小满|短剧",
+      "type": 3,
+      "api": "csp_HBJuXiaoManCAT",
+      "style": {
+        "type": "rect",
+        "ratio": 0.667
+      }
     },
     {
       "key": "xifanju",
